@@ -1,0 +1,81 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  background-color: #191F2D;
+  transition: left 0.3s ease;
+  border: 1px solid #ccc;
+}
+
+.sidebar.sidebar-open {
+  left: 0;
+}
+
+.sidebar-toggle-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.sidebar-toggle-button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-header {
+  color: #038A8A;
+  font-size: 1.8rem;
+  text-align: center;
+  margin: 30px 0 40px 0;
+  font-weight: 600;
+}
+
+.main-menu-text {
+  color: #8F99A5;
+  text-align: left;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  padding-left: 20px;
+}
+
+.menu-button {
+  color: #8F99A5;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: normal;
+  /* padding: 10px 20px; */
+  width: 100%;
+  cursor: pointer;
+  margin-bottom: 5px;
+  outline: none;
+}
+
+.menu-button:focus {
+  outline: none;
+  border: none;
+}
+
+.menu-button:active {
+  outline: none;
+  border: none;
+  background-color: #038A8A;
+  color: #ffffff;
+}
+
+.menu-button:hover {
+  background-color: #038A8A;
+  color: #ffffff;
+}

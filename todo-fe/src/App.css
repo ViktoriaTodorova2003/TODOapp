@@ -1,0 +1,38 @@
+.main-content {
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+.main-content.sidebar-open {
+  margin-left: 250px;
+}
+
+.main-toggle-button {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  width: 40px;
+  height: 40px;
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  z-index: 999;
+}
+
+.main-toggle-button:hover {
+  background-color: #e0e0e0;
+}
+
+.my-todos-panel {
+  padding: 20px;
+}
+
+.my-todos-panel h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
